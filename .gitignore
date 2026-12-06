@@ -1,0 +1,15 @@
+# Third-party downloaded binaries & personal configs (never commit)
+tools/
+*.exe
+*.zip
+*.7z
+*.msi
+*.cab
+*.ini
+*.log
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
